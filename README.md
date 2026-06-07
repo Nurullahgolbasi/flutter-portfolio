@@ -1,4 +1,4 @@
-# vera
+# vera (akkıllı su takip uygulaması )
 
 A new Flutter project.
 

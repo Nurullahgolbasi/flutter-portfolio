@@ -1,4 +1,4 @@
-# tabula
+# tabula (İNGİLİZCE TABU)
 
 A new Flutter project.
 
